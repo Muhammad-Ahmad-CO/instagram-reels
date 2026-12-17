@@ -1,0 +1,115 @@
+1
+00:00:00,900 --> 00:00:04,093
+Imagine this. The year is 2035.
+
+2
+00:00:04,343 --> 00:00:06,154
+One machine opens your bank,
+
+3
+00:00:06,154 --> 00:00:08,123
+your WhatsApp, your whole life,
+
+4
+00:00:08,123 --> 00:00:09,554
+in just one minute.
+
+5
+00:00:09,754 --> 00:00:10,936
+This is not a movie.
+
+6
+00:00:10,936 --> 00:00:12,919
+This is quantum computing.
+
+7
+00:00:13,269 --> 00:00:16,324
+A classical computer walks one path at a time.
+
+8
+00:00:16,524 --> 00:00:20,310
+A quantum computer walks millions of paths at once.
+
+9
+00:00:20,660 --> 00:00:21,938
+When does it arrive?
+
+10
+00:00:21,938 --> 00:00:24,825
+In 2026, it lives in the lab.
+
+11
+00:00:25,025 --> 00:00:27,465
+By 2030, companies will use it.
+
+12
+00:00:27,665 --> 00:00:30,472
+By 2035, it becomes ordinary.
+
+13
+00:00:30,822 --> 00:00:32,067
+What does AI gain?
+
+14
+00:00:32,067 --> 00:00:35,268
+A medicine that took ten years will take ten
+
+15
+00:00:35,268 --> 00:00:35,874
+days.
+
+16
+00:00:36,074 --> 00:00:37,800
+City traffic and batteries,
+
+17
+00:00:37,800 --> 00:00:39,176
+solved in seconds.
+
+18
+00:00:39,526 --> 00:00:41,676
+But the danger? Q-Day is coming,
+
+19
+00:00:41,676 --> 00:00:44,076
+and every password would die.
+
+20
+00:00:44,276 --> 00:00:46,199
+Thieves are stealing data today,
+
+21
+00:00:46,199 --> 00:00:48,372
+to open it tomorrow with quantum.
+
+22
+00:00:48,572 --> 00:00:51,420
+And the country that gets quantum first will rule
+
+23
+00:00:51,420 --> 00:00:52,226
+the world.
+
+24
+00:00:52,426 --> 00:00:53,694
+We are still sleeping.
+
+25
+00:00:54,244 --> 00:00:57,017
+So tell me, will quantum change our lives,
+
+26
+00:00:57,017 --> 00:00:58,360
+or destroy them?
+
+27
+00:00:58,560 --> 00:01:00,666
+Comment below, and follow me.
+
+28
+00:01:00,666 --> 00:01:02,132
+I am Muhammad Ahmed.
+
+29
+00:01:02,132 --> 00:01:04,946
+I build websites and games with AI.
